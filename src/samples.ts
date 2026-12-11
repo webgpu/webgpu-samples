@@ -42,6 +42,7 @@ import textRenderingMsdf from '../sample/textRenderingMsdf/meta';
 import texturedCube from '../sample/texturedCube/meta';
 import timestampQuery from '../sample/timestampQuery/meta';
 import transparentCanvas from '../sample/transparentCanvas/meta';
+import tunnelTaught from '../sample/tunnelTaught/meta';
 import twoCubes from '../sample/twoCubes/meta';
 import videoUploading from '../sample/videoUploading/meta';
 import visionTransformer from '../sample/visionTransformer/meta';
@@ -179,6 +180,7 @@ export const pageCategories: PageCategory[] = [
       particleLife,
       visionTransformer,
       webgpuAquarium,
+      tunnelTaught,
     },
   },
 
