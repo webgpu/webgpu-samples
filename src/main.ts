@@ -412,7 +412,7 @@ function parseURL() {
   const sampleUrl = new URL(sample, location.href);
   const sampleInfo = samplesByKey.get(basename(sampleUrl.pathname));
   setSampleIFrame(sampleInfo, sampleUrl.search);
-  if (sampleInfo) {
+  if (sampleInfo?.sources.length) {
     const hash = basename(url.hash.substring(1));
     const sourceInfo =
       sampleInfo.sources.find(({ path }) => basename(path) === hash) ||
