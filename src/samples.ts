@@ -16,6 +16,7 @@ import generateMipmap from '../sample/generateMipmap/meta';
 import helloTriangle from '../sample/helloTriangle/meta';
 import helloTriangleMSAA from '../sample/helloTriangleMSAA/meta';
 import imageBlur from '../sample/imageBlur/meta';
+import instanceSegmentation from '../sample/instanceSegmentation/meta';
 import instancedCube from '../sample/instancedCube/meta';
 import marchingCubes from '../sample/marchingCubes/meta';
 import metaballs from '../sample/metaballs/meta';
@@ -178,6 +179,7 @@ export const pageCategories: PageCategory[] = [
       alphaToCoverageEmulator,
       particleLife,
       visionTransformer,
+      instanceSegmentation,
       webgpuAquarium,
     },
   },
