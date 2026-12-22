@@ -38,6 +38,7 @@ import shadowMapping from '../sample/shadowMapping/meta';
 import skinnedMesh from '../sample/skinnedMesh/meta';
 import spookyball from '../sample/spookyball/meta';
 import stencilMask from '../sample/stencilMask/meta';
+import stormClouds from '../sample/stormClouds/meta';
 import textRenderingMsdf from '../sample/textRenderingMsdf/meta';
 import texturedCube from '../sample/texturedCube/meta';
 import timestampQuery from '../sample/timestampQuery/meta';
@@ -179,6 +180,7 @@ export const pageCategories: PageCategory[] = [
       particleLife,
       visionTransformer,
       webgpuAquarium,
+      stormClouds,
     },
   },
 
